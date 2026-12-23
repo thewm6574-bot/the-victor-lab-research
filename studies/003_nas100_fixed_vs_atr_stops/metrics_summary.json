@@ -1,0 +1,24 @@
+{
+  "study_id": "003_nas100_fixed_vs_atr_stops",
+  "experiment_id": "atr_stops",
+  "canonical_symbol": "NAS100",
+  "display_asset_name": "Nasdaq 100",
+  "date_range": "2026-06-24 to 2026-12-23",
+  "bars_m15": 11900,
+  "aligned_trades": 391,
+  "static_stop_units": 27.8,
+  "unit_label": "pts",
+  "fixed_survival_pct": 43.2,
+  "atr_survival_pct": 70.6,
+  "fixed_pf": 1.0,
+  "atr_pf": 1.01,
+  "max_dd_fixed_pct": 21.17,
+  "max_dd_atr_pct": 18.2,
+  "net_ret_fixed_pct": -3.84,
+  "net_ret_atr_pct": -0.22,
+  "library_credits": [
+    "numpy",
+    "pandas",
+    "MetaTrader5"
+  ]
+}

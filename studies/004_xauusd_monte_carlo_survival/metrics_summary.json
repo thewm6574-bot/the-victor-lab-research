@@ -1,0 +1,58 @@
+{
+  "study_id": "004_xauusd_monte_carlo_survival",
+  "experiment_id": "monte_carlo",
+  "canonical_symbol": "XAUUSD",
+  "display_asset_name": "Gold",
+  "date_range": "2026-06-24 to 2026-12-23",
+  "bars_m15": 11915,
+  "aligned_trades": 373,
+  "library_credits": [
+    "quantstats",
+    "numpy",
+    "MetaTrader5"
+  ],
+  "profit_factor": 1.11,
+  "quantstats": {
+    "sharpe": 1.21,
+    "sortino": 1.82,
+    "cvar_95_pct": 4.63,
+    "bust_prob_pct": 99.9,
+    "goal_prob_pct": 100.0,
+    "maxdd_median_pct": 19.0,
+    "maxdd_p95_worst_pct": 27.9
+  },
+  "risk_sweep": [
+    {
+      "risk_pct": 0.5,
+      "bust_prob_pct": 41.7,
+      "goal_prob_pct": 71.8,
+      "median_max_dd_pct": 9.1,
+      "p95_max_dd_pct": 17.5,
+      "median_final_ret_pct": 11.2
+    },
+    {
+      "risk_pct": 1.0,
+      "bust_prob_pct": 97.3,
+      "goal_prob_pct": 86.0,
+      "median_max_dd_pct": 18.1,
+      "p95_max_dd_pct": 32.8,
+      "median_final_ret_pct": 19.6
+    },
+    {
+      "risk_pct": 2.0,
+      "bust_prob_pct": 100.0,
+      "goal_prob_pct": 93.3,
+      "median_max_dd_pct": 32.7,
+      "p95_max_dd_pct": 54.7,
+      "median_final_ret_pct": 47.2
+    },
+    {
+      "risk_pct": 3.0,
+      "bust_prob_pct": 100.0,
+      "goal_prob_pct": 93.8,
+      "median_max_dd_pct": 46.5,
+      "p95_max_dd_pct": 72.3,
+      "median_final_ret_pct": 52.8
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "study_id": "001_xauusd_fixed_vs_atr_stops",
+  "experiment_id": "atr_stops",
+  "canonical_symbol": "XAUUSD",
+  "display_asset_name": "Gold",
+  "date_range": "2026-06-24 to 2026-12-23",
+  "bars_m15": 11918,
+  "aligned_trades": 373,
+  "static_stop_units": 4.09,
+  "unit_label": "$/oz",
+  "fixed_survival_pct": 40.5,
+  "atr_survival_pct": 74.0,
+  "fixed_pf": 0.92,
+  "atr_pf": 1.11,
+  "max_dd_fixed_pct": 18.83,
+  "max_dd_atr_pct": 16.56,
+  "net_ret_fixed_pct": -18.74,
+  "net_ret_atr_pct": 21.63,
+  "library_credits": [
+    "numpy",
+    "pandas",
+    "MetaTrader5"
+  ]
+}

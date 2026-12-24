@@ -22,6 +22,7 @@ Our goal is simple: test trading claims, stop-loss mechanics, and risk managemen
 | **002** | `EURUSD` | Fixed vs. 1.5x ATR Stop-Loss Backtest | `MetaTrader5`, `numpy`, `pandas` | [View Study](studies/002_eurusd_fixed_vs_atr_stops/research_summary.md) |
 | **003** | `NAS100` | Fixed vs. 1.5x ATR Stop-Loss Backtest | `MetaTrader5`, `numpy`, `pandas` | [View Study](studies/003_nas100_fixed_vs_atr_stops/research_summary.md) |
 | **004** | `XAUUSD` | 1,000-Path Monte Carlo & Prop-Firm Survival | `quantstats`, `numpy`, `MetaTrader5` | [View Study](studies/004_xauusd_monte_carlo_survival/research_summary.md) |
+| **005** | `NAS100` | 400-Combo MA Parameter Heatmap & Overfitting Audit | `vectorbt`, `numpy`, `MetaTrader5` | [View Study](studies/005_nas100_param_heatmap_overfitting/research_summary.md) |
 
 ---
 
